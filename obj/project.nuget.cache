@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "dgSpecHash": "0LY5fLvOvHs=",
+  "success": true,
+  "projectFilePath": "C:\\sandbox\\aguidojotest\\A2UISampe\\A2UISampe.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\w_tul\\.nuget\\packages\\azure.ai.openai\\2.1.0\\azure.ai.openai.2.1.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\azure.core\\1.52.0\\azure.core.1.52.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\azure.identity\\1.20.0\\azure.identity.1.20.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\google.protobuf\\3.30.2\\google.protobuf.3.30.2.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.agents.ai\\1.0.0-rc5\\microsoft.agents.ai.1.0.0-rc5.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.agents.ai.abstractions\\1.0.0-rc5\\microsoft.agents.ai.abstractions.1.0.0-rc5.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.agents.ai.openai\\1.0.0-rc5\\microsoft.agents.ai.openai.1.0.0-rc5.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.4\\microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\10.0.3\\microsoft.bcl.asyncinterfaces.10.0.3.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.extensions.ai\\10.4.1\\microsoft.extensions.ai.10.4.1.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\10.4.1\\microsoft.extensions.ai.abstractions.10.4.1.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.extensions.ai.openai\\10.4.1\\microsoft.extensions.ai.openai.10.4.1.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.extensions.compliance.abstractions\\10.4.0\\microsoft.extensions.compliance.abstractions.10.4.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.extensions.vectordata.abstractions\\9.7.0\\microsoft.extensions.vectordata.abstractions.9.7.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.identity.client\\4.83.1\\microsoft.identity.client.4.83.1.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.identity.client.extensions.msal\\4.83.1\\microsoft.identity.client.extensions.msal.4.83.1.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.14.0\\microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.ml.tokenizers\\2.0.0\\microsoft.ml.tokenizers.2.0.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\openai\\2.9.1\\openai.2.9.1.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\system.clientmodel\\1.10.0\\system.clientmodel.1.10.0.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\system.memory.data\\10.0.3\\system.memory.data.10.0.3.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\system.numerics.tensors\\10.0.4\\system.numerics.tensors.10.0.4.nupkg.sha512",
+    "C:\\Users\\w_tul\\.nuget\\packages\\system.security.cryptography.protecteddata\\4.5.0\\system.security.cryptography.protecteddata.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

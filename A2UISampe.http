@@ -1,0 +1,61 @@
+@A2UISampe_HostAddress = http://localhost:5105
+
+### Generate a form UI
+POST {{A2UISampe_HostAddress}}/api/a2ui
+Content-Type: application/json
+
+{
+  "prompt": "Create a contact form with fields for Name, Email, and Message"
+}
+
+### Generate a card UI
+POST {{A2UISampe_HostAddress}}/api/a2ui
+Content-Type: application/json
+
+{
+  "prompt": "Show an info card about a successful order with Confirm and Cancel buttons"
+}
+
+### Generate a list UI
+POST {{A2UISampe_HostAddress}}/api/a2ui
+Content-Type: application/json
+
+{
+  "prompt": "Show a list of three tasks: Review PR, Update docs, Deploy to staging"
+}
+
+### Generate UI on a custom surface
+POST {{A2UISampe_HostAddress}}/api/a2ui
+Content-Type: application/json
+
+{
+  "prompt": "Create a login form with Username and Password",
+  "surfaceId": "login-panel"
+}
+
+### Send a user action (e.g. form submit)
+POST {{A2UISampe_HostAddress}}/api/a2ui/action
+Content-Type: application/json
+
+{
+  "surfaceId": "main",
+  "actionName": "submit-contact",
+  "sourceComponentId": "submit-btn",
+  "context": {
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "message": "Hello!"
+  }
+}
+
+### Send a button click action
+POST {{A2UISampe_HostAddress}}/api/a2ui/action
+Content-Type: application/json
+
+{
+  "surfaceId": "main",
+  "actionName": "confirm",
+  "sourceComponentId": "btn-0"
+}
+
+###
